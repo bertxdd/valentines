@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <title>hellooooo</title>
+</head>
+<body>
+    <div id="header">
+        <h1>Will you be my valentine?</h1>
+    </div>
+    <div id="buttonContainer">
+        <button id="yesButton">Yes</button>
+        <button id="noButton">No</button>
+    </div>
+    <script>
+        const noButton = document.getElementById('noButton');
+        const yesButton = document.getElementById('yesButton');
+        const buttonContainer = document.getElementById('buttonContainer');
+
+        noButton.addEventListener('click', function() {
+            const containerWidth = buttonContainer.clientWidth;
+            const containerHeight = buttonContainer.clientHeight;
+            const buttonWidth = noButton.clientWidth;
+            const buttonHeight = noButton.clientHeight;
+
+            const randomX = Math.random() * (containerWidth - buttonWidth);
+            const randomY = Math.random() * (containerHeight - buttonHeight);
+
+            noButton.style.position = 'absolute';
+            noButton.style.left = `${randomX}px`;
+            noButton.style.top = `${randomY}px`;
+        });
+
+        yesButton.addEventListener('click', function() {
+            window.location.href = 'yey.html';
+        });
+    </script>
+</body>
+</html>

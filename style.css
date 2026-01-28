@@ -1,0 +1,77 @@
+body {
+    background-image: url('bg.webp');
+    background-repeat: no-repeat;
+    background-size: cover; /* Changed to cover for better responsiveness */
+    margin: 0; /* Remove default margin */
+    padding: 0; /* Remove default padding */
+}
+
+#header {
+    display: flex;
+    justify-content: center;
+    padding: 50px;
+    position: relative;
+    top: 20%; /* Adjusted for better positioning */
+}
+
+#header h1 {
+    color: white;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 2.5rem; /* Use rem for responsive font size */
+    text-align: center; /* Center text */
+}
+
+#buttonContainer {
+    position: relative;
+    width: 80%; /* Use percentage for responsiveness */
+    max-width: 400px; /* Set a max width */
+    height: 200px;
+    margin: 20px auto; /* Center the container */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap; /* Allow buttons to wrap */
+}
+
+button {
+    border: none;
+    border-radius: 20px;
+    background: linear-gradient(32deg, #f4037b, #f441a5, #ff3bef, #f403ac);
+    transition: all 1.5s ease;
+    font-family: 'Ropa Sans', sans-serif;
+    font-weight: bold;
+    letter-spacing: 0.05rem;
+    padding: 10px 20px;
+    margin: 10px; /* Adjusted margin for better spacing */
+    flex: 1 1 45%; /* Allow buttons to grow and shrink */
+    max-width: 150px; /* Set a max width for buttons */
+}
+
+button span {
+    display: inline-block;
+    font-size: 1.5rem; /* Use rem for responsive font size */
+    border-radius: 20px;
+    background: #ffffff10;
+    backdrop-filter: blur(20px);
+    transition: 0.4s ease-in-out;
+    transition-property: color;
+    height: 100%;
+    width: 100%;
+}
+
+button span:hover {
+    backdrop-filter: blur(0px);
+    color: #ffffff;
+}
+
+/* Media Queries for smaller screens */
+@media (max-width: 600px) {
+    #header h1 {
+        font-size: 1.8rem; /* Smaller font size for mobile */
+    }
+
+    button {
+        font-size: 1rem; /* Smaller font size for buttons */
+        padding: 8px 16px; /* Adjust padding */
+    }
+}
